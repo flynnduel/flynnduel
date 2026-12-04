@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "affogato": {
+      "type": "http",
+      "url": "https://api.affogato.ai/mcp"
+    }
+  }
+}
