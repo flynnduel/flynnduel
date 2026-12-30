@@ -2,9 +2,13 @@
   "extraKnownMarketplaces": {
     "superpowers-dev": {
       "source": { "source": "github", "repo": "obra/superpowers" }
+    },
+    "fdeops": {
+      "source": { "source": "github", "repo": "suboss87/fdeops" }
     }
   },
   "enabledPlugins": {
-    "superpowers@superpowers-dev": true
+    "superpowers@superpowers-dev": true,
+    "fdeops@fdeops": true
   }
 }
